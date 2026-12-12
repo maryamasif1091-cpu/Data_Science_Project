@@ -1,0 +1,93 @@
+{
+  "train_shape_raw": [
+    307511,
+    122
+  ],
+  "test_shape_raw": [
+    48744,
+    121
+  ],
+  "cols_with_missing": 67,
+  "missing_threshold": 60,
+  "dropped_cols": [
+    "COMMONAREA_AVG",
+    "COMMONAREA_MODE",
+    "COMMONAREA_MEDI",
+    "NONLIVINGAPARTMENTS_MEDI",
+    "NONLIVINGAPARTMENTS_MODE",
+    "NONLIVINGAPARTMENTS_AVG",
+    "FONDKAPREMONT_MODE",
+    "LIVINGAPARTMENTS_AVG",
+    "LIVINGAPARTMENTS_MEDI",
+    "LIVINGAPARTMENTS_MODE",
+    "FLOORSMIN_MODE",
+    "FLOORSMIN_AVG",
+    "FLOORSMIN_MEDI",
+    "YEARS_BUILD_AVG",
+    "YEARS_BUILD_MODE",
+    "YEARS_BUILD_MEDI",
+    "OWN_CAR_AGE"
+  ],
+  "anomaly_rows": 55374,
+  "xna_counts": {
+    "CODE_GENDER": 4,
+    "ORGANIZATION_TYPE": 55374
+  },
+  "n_flags": 18,
+  "default_pct": 8.07290819810738,
+  "repaid_pct": 91.92709180189263,
+  "imbalance_ratio": 11.38710976837865,
+  "income_max": 117000000.0,
+  "income_p99": 472500.0,
+  "income_corr_all": -0.0027270042041453533,
+  "income_corr_capped": -0.02419243517588765,
+  "n_features": 190,
+  "ols_mse_train": 0.06933790445327759,
+  "ols_mse_test": 0.06927230209112167,
+  "ols_rmse_test": 0.26319631853641434,
+  "ols_mse_base": 0.07421079663022367,
+  "ols_min": -0.8301486968994141,
+  "ols_max": 0.7122402191162109,
+  "ols_below0": 11.983155293237727,
+  "ols_above1": 0.0,
+  "ols_auc": 0.75129381207025,
+  "ols_intercept": 28.346046447753906,
+  "l2_best": {
+    "C": 0.001
+  },
+  "l1_best": {
+    "C": 0.05
+  },
+  "l1_zero": 44,
+  "n_coefs": 190,
+  "tree_params": {
+    "max_depth": 5,
+    "min_samples_leaf": 500,
+    "ccp_alpha": 0
+  },
+  "rf_params": {
+    "max_depth": 12,
+    "min_samples_leaf": 100,
+    "n_estimators": 100
+  },
+  "best_name": "Logistic L1",
+  "cm": {
+    "0.50": {
+      "threshold": 0.5,
+      "TN": 39128,
+      "FP": 17410,
+      "FN": 1570,
+      "TP": 3395
+    },
+    "tuned": {
+      "threshold": 0.6780911827660532,
+      "TN": 50637,
+      "FP": 5901,
+      "FN": 3037,
+      "TP": 1928
+    }
+  },
+  "acc_majority": 0.9192722306228964,
+  "acc_best": 0.6913971676178398,
+  "ols_vs_best": 0.75129381207025
+}

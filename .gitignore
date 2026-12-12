@@ -1,0 +1,16 @@
+
+data/
+*.csv
+*.csv.gz
+*.npz
+*.pkl
+*.joblib
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+venv/
+.DS_Store
+
+reports/previous_run_before_changes/
